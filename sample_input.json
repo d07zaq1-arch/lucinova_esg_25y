@@ -1,0 +1,11 @@
+{
+  "scope1": {
+    "fuel_liters": 1000
+  },
+  "scope2": {
+    "electricity_kwh": 5000
+  },
+  "scope3": {
+    "business_travel_km": 20000
+  }
+}
